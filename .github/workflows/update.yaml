@@ -31,7 +31,7 @@ jobs:
         run: make generate
 
       - name: Commit
-        uses: devops-infra/action-commit-push@a419a3f417a915e3e1feb68d2f670eded95d37fe
+        uses: devops-infra/action-commit-push@78106b1da751a2b2e4c09d2477c08edfb34cd206
         with:
           github_token: ${{ steps.ci-token.outputs.token }}
           commit_message: "update"
